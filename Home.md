@@ -70,7 +70,7 @@ documents the current workaround and what native support would replace.
 - [[plugin-audit-logging]] — flow plugin mutations into `action_logs` for `tools/viewlog.pl`
 - [[plugin-transactions]] — `_txn` helper for multi-statement integrity under Plack `AutoCommit=1`
 - [[plugin-cron-idempotency]] — reentrant `cronjob_nightly` via `action_logs` sentinels
-- [[plugin-additional-fields]] — wire Koha's `additional_fields` to plugin entities without `Koha::Object`
+- [[plugin-additional-fields]] — wire Koha's `additional_fields` to plugin entities on the raw-DBI path (plugins that register a DBIx::Class schema inherit the mixin directly)
 - [[plugin-koha-integrations]] — consume AVs, patron categories, desks, library groups, calendar
 - [[plugin-rest-api]] — `openapi.json`, controllers, `x-koha-authorization`, shared logic
 - [[plugin-ui-conventions]] — sidebar, `page-section`, DataTables, Bootstrap modals, light-DOM Lit
