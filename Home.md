@@ -80,6 +80,7 @@ documents the current workaround and what native support would replace.
 - [[plugin-cypress]] — running Cypress against ktd from a plugin tree, fixture helpers, memcached cache invalidation, runner script
 - [[plugin-module-organization]] — `Lib::*` helpers, `Controllers/<Surface>/<Op>.pm` per-op packages, numbered migration registry in `Lib::Schema`
 - [[plugin-ci]] — GitHub Actions workflow against ktd, weekly Koha clone + image caches, ready-signal polling, tag-gated release
+- [[plugin-debian-packaging]] — package layout, Koha version bounds, multi-instance lifecycle, local validation, and forge-neutral CI design
 
 ## Configuration
 
