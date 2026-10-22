@@ -104,7 +104,9 @@ Legacy `.env` files are still supported. Migrate with `koha-plugin migrate yml`.
 ## Examples
 
 - [koha-plugin-pomodoro](https://github.com/pders01/koha-plugin-pomodoro)
-- [koha-plugin-command-palette](https://github.com/pders01/koha-plugin-command-palette) (This one is currently private because I reviewed it and made some stupid decisions so it shouldn't be used yet)
+- [koha-plugin-command-palette](https://github.com/pders01/koha-plugin-command-palette)
+  - This one is currently private because I reviewed it and made some stupid decisions.
+  - It shouldn't be used in its current state.
 
 ## Related
 
